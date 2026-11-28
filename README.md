@@ -181,14 +181,13 @@ If you find this software useful, please consider [becoming a supporter](https:/
 
 # License
 
-[MBSL](LICENSE).
+[BSD 3-Clause](LICENSE).
 
 ## Crediting
 
-This library is licensed under the [Más Bandwidth Source License (MBSL)](LICENSE),
-which is BSD 3-Clause plus one clause: products that incorporate it must include
-this credit in their product credits, or in their documentation:
+The license does not require credit. It is an official request: if you use this library
+in a product, please credit it in your product credits or documentation:
 
 > reliable.rs by Glenn Fiedler and Rowan Claude
 
-Free to use, source open, credit required. Fair credit keeps open source honest.
+Free to use, source open. Fair credit keeps open source honest.

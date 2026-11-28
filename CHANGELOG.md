@@ -2,6 +2,11 @@
 
 Versions track the upstream C library.
 
+## 1.4.7 (2026-11-28)
+
+reliable.rs is BSD 3-Clause again, the same license as the original C library. No code
+changes.
+
 ## 1.4.6 (2026-11-27)
 
 Carries the behaviour changes of C reliable 1.4.6. Nothing on the wire changes; the

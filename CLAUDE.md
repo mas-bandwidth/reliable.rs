@@ -39,8 +39,8 @@ in the library; the only unsafe in the repo is FFI in the `wire-compat` test cra
 
 ## Invariants — do not break these
 
-1. **Wire compatibility with C reliable 1.4.5 is the defining property.** `wire-compat/`
-   vendors the C reference (pinned at 1.4.5, commit `e4e7092`) and CI cross-feeds
+1. **Wire compatibility with C reliable 1.4.7 is the defining property.** `wire-compat/`
+   vendors the C reference (pinned at 1.4.7, commit `3955f34`) and CI cross-feeds
    traffic both directions and requires byte-identical transcripts, on every push and
    PR, on Linux/macOS/Windows. Branch protection on `main` requires these checks (plus
    the rest of CI) for PR merges; force pushes are blocked. Any wire-format change is a

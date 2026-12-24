@@ -2,6 +2,16 @@
 
 Versions track the upstream C library.
 
+## 1.4.8 (2026-12-24)
+
+Carries the behaviour change of C reliable 1.4.7, which is also the vendored
+wire-compatibility reference now. The packet format does not change.
+
+- **The received window moves only when a packet is accepted.** A fragment does not move
+  it, so a large packet that is never completed no longer makes older packets that arrive
+  after it stale. A fragment behind the window is counted `num_fragments_invalid` before
+  anything is allocated for it.
+
 ## 1.4.7 (2026-11-28)
 
 reliable.rs is BSD 3-Clause again, the same license as the original C library. No code
